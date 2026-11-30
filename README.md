@@ -304,24 +304,3 @@ Open 👉 **http://localhost:5000**
 
 ---
 
-## 👨‍💻 Developer
-
-<div align="center">
-
-<img src="https://avatars.githubusercontent.com/AshishCherian15" width="80" style="border-radius:50%"/>
-
-**Ashish Cherian**
-
-[![GitHub](https://img.shields.io/badge/GitHub-AshishCherian15-181717?style=for-the-badge&logo=github)](https://github.com/AshishCherian15)
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
-
-<div align="center">
-
-*Built with using Flask • SQLAlchemy • Bootstrap • Neon PostgreSQL • Vercel*
-
-</div>
